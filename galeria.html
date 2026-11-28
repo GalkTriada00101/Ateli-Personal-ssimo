@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/galeria.css">
 </head>
+
 <body>
 
   <header>
@@ -25,7 +27,96 @@
     <section class="catalogo">
       <h1>Galeria</h1>
     </section>
+
+    <section id="grid">
+      <section id="filtros">
+        <form action="">
+          <fieldset>
+            <legend>Tipo de roupa</legend>
+            <div>
+              <input name="tipo" id="noivaFesta" type="radio">
+              <label for="tipo">Noivas e Festa</label>
+            </div>
+            <div>
+              <input name="tipo" id="alfaiataria" type="radio">
+              <label for="tipo">Alfaiataria Feminina</label>
+            </div>
+            <div>
+              <input name="tipo" id="outros" type="radio">
+              <label for="tipo">Outros</label>
+            </div>
+
+          </fieldset>
+          <fieldset>
+            <legend>Cores</legend>
+            <div>
+              <input id="Branca" type="checkbox" name="cor" value="branca">
+              <label for="Branca">Branca</label>
+            </div>
+            <div>
+              <input id="Preto" type="checkbox" name="cor" value="preto">
+              <label for="Preto">Preto</label>
+            </div>
+            <div>
+              <input id="Roxo" type="checkbox" name="cor" value="roxo">
+              <label for="Roxo">Roxo</label>
+            </div>
+            <div>
+              <input id="Vermelho" type="checkbox" name="cor" value="vermelho">
+              <label for="Vermelho">Vermelho</label>
+            </div>
+          </fieldset>
+
+        </form>
+      </section>
+
+      <section id="cards">
+        <h2>Em alta</h2>
+        <div class="conteiner">
+
+          <div class="card">
+            <a href=""><img src="imagens\vestidoNoiva1.jpg" alt=""></a>
+          </div>
+          <div class="card">
+            <a href=""><img src="imagens\vestidoNoiva2.jpg" alt=""></a>
+          </div>
+          <div class="card">
+            <a href=""><img src="imagens\VestidoLongo2.jpg" alt=""></a>
+          </div>
+        </div>
+        <h2>Recentes</h2>
+        <div class="conteiner">
+
+          <div class="card">
+            <a href=""><img src="imagens\roupaCasual1.jpg" alt=""></a>
+          </div>
+          <div class="card">
+            <a href=""><img src="imagens\vestidoCurto1.jpg" alt=""></a>
+          </div>
+          <div class="card">
+            <a href=""><img src="imagens\vestidoCurto2.jpg" alt=""></a>
+          </div>
+        </div>
+        <h2>Temporada</h2>
+        <div class="conteiner">
+
+          <div class="card">
+            <a href=""><img src="imagens\VestidoLongo1.jpg" alt=""></a>
+          </div>
+          <div class="card">
+            <a href=""><img src="imagens\vestidoTemporada.jpg" alt=""></a>
+          </div>
+          <div class="card">
+            <a href=""><img src="imagens\roupaCasual2.jpg" alt=""></a>
+          </div>
+        </div>
+
+      </section>
+
+    </section>
   </main>
+
+
 
   <footer>
     <div class="contatos-footer">
@@ -36,4 +127,5 @@
   </footer>
 
 </body>
+
 </html>
