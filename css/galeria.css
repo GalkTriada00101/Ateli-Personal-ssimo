@@ -33,7 +33,7 @@ main {
   gap: 45px;
 }
 
-/* Painel de filtros refinado, fixo ao rolar e com efeitos discretos */
+
 #filtros {
   position: sticky;
   top: 95px;
