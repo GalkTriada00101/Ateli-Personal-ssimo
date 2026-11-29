@@ -9,14 +9,20 @@ body {
   justify-content: center;
   align-items: center;
   width: 100%;
-  padding: 35px 5% 20px;
+  padding: 40px 5% 25px;
 }
 
+/* Logo aumentada e centralizada */
 #banner img {
-  max-width: 280px;
+  max-width: 360px;
   width: 100%;
   height: auto;
   margin: 0 auto;
+  transition: transform 0.4s ease;
+}
+
+#banner img:hover {
+  transform: scale(1.02);
 }
 
 main {
@@ -24,7 +30,7 @@ main {
 }
 
 .categorias {
-  max-width: 1200px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 20px 6%;
 }
@@ -32,82 +38,94 @@ main {
 #container {
   display: flex;
   justify-content: space-between;
-  gap: 30px;
+  gap: 28px;
 }
 
 .card {
   background-color: #CBB9B1;
   border: 1px solid #D7AA05;
   width: 31%;
-  border-radius: 20px;
-  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.12);
-  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
   overflow: hidden;
 }
 
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.16);
 }
 
+/* Altura menor que a foto do Sobre para manter proporção equilibrada */
 .img-categorias {
   width: 100%;
-  height: 300px;
+  height: 220px;
   object-fit: cover;
-  border-radius: 10px 10px 0 0;
+  object-position: center top;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .img-categorias {
+  transform: scale(1.03);
 }
 
 .text-card {
-  padding: 12px;
+  padding: 14px 12px;
 }
 
 .text-card h3 {
   text-align: center;
   font-family: 'Montserrat', sans-serif;
-  font-size: 1.3rem;
+  font-size: 1.15rem;
+  font-weight: 600;
   color: #222;
-  margin: 8px 0;
+  margin: 4px 0;
 }
 
 #sobre {
-  margin-top: 80px;
+  margin-top: 75px;
   background-color: #E0E2E4;
-  padding: 50px 6%;
+  padding: 55px 6%;
 }
 
 #sobre h2 {
-  max-width: 1200px;
-  margin: 0 auto 25px;
+  max-width: 1120px;
+  margin: 0 auto 24px;
   font-size: 2rem;
   color: #343536;
 }
 
 .container-sobre {
-  max-width: 1200px;
+  max-width: 1120px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 40px;
+  gap: 45px;
 }
 
 .text-sobre {
-  width: 50%;
+  width: 52%;
 }
 
 #sobre p {
   text-align: justify;
-  line-height: 1.7;
+  line-height: 1.75;
   margin-bottom: 14px;
   font-family: 'Montserrat', sans-serif;
+  color: #2c2c2c;
 }
 
 .imagem-sobre {
-  width: 50%;
+  width: 48%;
 }
 
+/* Maior imagem de foto da página, proporcional ao bloco de texto */
 #img-modelista {
   width: 100%;
-  border-radius: 10px;
-  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.15);
+  height: 360px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
 }
