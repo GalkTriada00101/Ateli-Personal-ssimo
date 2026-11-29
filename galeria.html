@@ -17,15 +17,21 @@
 <body>
 
   <header>
-    <a href="index.html" class="logo">Ateliê Personalíssimo</a>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="index.html#sobre">Sobre</a></li>
-        <li><a href="galeria.html">Galeria</a></li>
-        <li><a href="pedidos.html">Pedidos Customizados</a></li>
-      </ul>
-    </nav>
+    <div class="nav-esquerda">
+      <a href="index.html" class="logo">
+        <img src="imagens/logo.png" alt="Logo Ateliê Personalíssimo" class="logo-img">
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <a href="pedidos.html" class="btn-pedidos">Pedidos<br>Customizados</a>
   </header>
 
   <main>
@@ -40,15 +46,15 @@
             <legend>Tipo de roupa</legend>
             <div>
               <input name="tipo" id="noivaFesta" type="radio">
-              <label for="tipo">Noivas e Festa</label>
+              <label for="noivaFesta">Noivas e Festa</label>
             </div>
             <div>
               <input name="tipo" id="alfaiataria" type="radio">
-              <label for="tipo">Alfaiataria Feminina</label>
+              <label for="alfaiataria">Alfaiataria Feminina</label>
             </div>
             <div>
               <input name="tipo" id="outros" type="radio">
-              <label for="tipo">Outros</label>
+              <label for="outros">Outros</label>
             </div>
 
           </fieldset>
@@ -80,39 +86,39 @@
         <div class="conteiner">
 
           <div class="card">
-            <a href=""><img src="imagens\vestidoNoiva1.jpg" alt=""></a>
+            <a href=""><img src="imagens/vestidoNoiva1.jpg" alt=""></a>
           </div>
           <div class="card">
-            <a href=""><img src="imagens\vestidoNoiva2.jpg" alt=""></a>
+            <a href=""><img src="imagens/vestidoNoiva2.jpg" alt=""></a>
           </div>
           <div class="card">
-            <a href=""><img src="imagens\VestidoLongo2.jpg" alt=""></a>
+            <a href=""><img src="imagens/VestidoLongo2.jpg" alt=""></a>
           </div>
         </div>
         <h2>Recentes</h2>
         <div class="conteiner">
 
           <div class="card">
-            <a href=""><img src="imagens\roupaCasual1.jpg" alt=""></a>
+            <a href=""><img src="imagens/roupaCasual1.jpg" alt=""></a>
           </div>
           <div class="card">
-            <a href=""><img src="imagens\vestidoCurto1.jpg" alt=""></a>
+            <a href=""><img src="imagens/vestidoCurto1.jpg" alt=""></a>
           </div>
           <div class="card">
-            <a href=""><img src="imagens\vestidoCurto2.jpg" alt=""></a>
+            <a href=""><img src="imagens/vestidoCurto2.jpg" alt=""></a>
           </div>
         </div>
         <h2>Temporada</h2>
         <div class="conteiner">
 
           <div class="card">
-            <a href=""><img src="imagens\VestidoLongo1.jpg" alt=""></a>
+            <a href=""><img src="imagens/VestidoLongo1.jpg" alt=""></a>
           </div>
           <div class="card">
-            <a href=""><img src="imagens\vestidoTemporada.jpg" alt=""></a>
+            <a href=""><img src="imagens/vestidoTemporada.jpg" alt=""></a>
           </div>
           <div class="card">
-            <a href=""><img src="imagens\roupaCasual2.jpg" alt=""></a>
+            <a href=""><img src="imagens/roupaCasual2.jpg" alt=""></a>
           </div>
         </div>
 
@@ -121,12 +127,26 @@
     </section>
   </main>
 
-
-
   <footer>
-    <div class="contatos-footer">
-      <span>@AteliePersonalissimo</span>
-      <span>AteliePersonalissimo@gmail.com</span>
+    <div class="redes-footer">
+      <div class="contatos-footer">
+        <a href="" target="_blank">
+          <img src="" alt="">
+        </a>
+        <span>@AteliePersonalissimo</span>
+      </div>
+      <div class="contatos-footer">
+        <a href="" target="_blank">
+          <img src="" alt="">
+        </a>
+        <span>AteliePersonalissimo</span>
+      </div>
+      <div class="contatos-footer">
+        <a href="" target="_blank">
+          <img src="" alt="">
+        </a>
+        <span>AteliePersonalissimo@gmail.com</span>
+      </div>
     </div>
     <p>Desenvolvido por Bruno Moreira, Júlio Cezar, Gabriel Torres, Arthur Pereira e Pedro Assis - 2026</p>
   </footer>
