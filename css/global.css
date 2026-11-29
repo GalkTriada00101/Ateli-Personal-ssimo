@@ -1,5 +1,5 @@
 :root {
-  --cor-fundo: #faf8f5;
+  --cor-fundo: #f5f0ed;
   --cor-texto: #222;
   --cor-destaque: #8c6239;
   --cor-cinza-claro: #e0e2e4;
@@ -40,13 +40,17 @@ h2 {
 }
 
 header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   background-color: #3f3e3d;
-  padding: 16px 5%;
+  padding: 14px 5%;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
 
 .nav-esquerda {
@@ -66,7 +70,7 @@ header {
   height: 50px;
   border-radius: 50%;
   object-fit: cover;
-  background-color: #fff;
+  background-color: #ffffff;
 }
 
 nav ul {
@@ -102,12 +106,6 @@ main {
   width: 100%;
 }
 
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 35px 6%;
-}
-
 footer {
   background-color: var(--cor-escura);
   color: #ccc;
@@ -130,7 +128,7 @@ footer {
   gap: 8px;
 }
 
-.contatos-footer img {
-  width: 20px;
-  height: 20px;
+.contatos-footer a {
+  display: flex;
+  align-items: center;
 }
