@@ -1,48 +1,67 @@
 main {
-  padding: 45px 5% 65px;
+  background: linear-gradient(180deg, #f5f0ed 0%, #e9dfd7 100%);
+  padding: 50px 5% 70px;
 }
 
 .box-form {
   max-width: 620px;
   margin: 0 auto;
-  background-color: #fff;
-  padding: 36px 40px;
-  border: 1px solid #e2dcd5;
+  background-color: #fffdfb;
+  padding: 40px 44px;
+  border: 1px solid #dfd6ce;
+  border-top: 4px solid #8c6239;
   border-radius: 14px;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+  box-shadow: 0 10px 28px rgba(63, 62, 61, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box-form:hover {
+  box-shadow: 0 14px 34px rgba(63, 62, 61, 0.12);
 }
 
 .box-form h1 {
-  margin-bottom: 24px;
+  margin-bottom: 26px;
   font-size: 28px;
   text-align: center;
   color: #343536;
+  letter-spacing: 0.5px;
 }
 
 .grupo {
   display: flex;
   flex-direction: column;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .grupo label {
   margin-bottom: 6px;
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 600;
   color: #3f3e3d;
+  transition: color 0.2s ease;
+}
+
+.grupo:focus-within label {
+  color: #8c6239;
 }
 
 .grupo input,
 .grupo select,
 .grupo textarea {
-  padding: 11px 13px;
-  border: 1px solid #ccc5be;
+  padding: 11px 14px;
+  border: 1px solid #cfc7bf;
   border-radius: 8px;
-  background-color: #faf8f5;
+  background-color: #faf7f4;
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
   color: #222;
-  transition: border-color 0.2s, box-shadow 0.2s;
+  transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.grupo input:hover,
+.grupo select:hover,
+.grupo textarea:hover {
+  border-color: #a8988a;
 }
 
 .grupo input:focus,
@@ -50,19 +69,39 @@ main {
 .grupo textarea:focus {
   outline: none;
   border-color: #8c6239;
-  background-color: #fff;
-  box-shadow: 0 0 0 3px rgba(140, 98, 57, 0.15);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(140, 98, 57, 0.14);
 }
 
+/* Estilo sob medida para o campo de envio de imagem */
 .grupo input[type="file"] {
-  background-color: transparent;
+  background-color: #faf7f4;
+  border: 1px dashed #bfb5ac;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.grupo input[type="file"]::file-selector-button {
+  background-color: #3f3e3d;
+  color: #fff;
   border: none;
-  padding: 6px 0;
+  padding: 7px 14px;
+  border-radius: 6px;
+  margin-right: 12px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.grupo input[type="file"]::file-selector-button:hover {
+  background-color: #8c6239;
 }
 
 .linha {
   display: flex;
-  gap: 15px;
+  gap: 16px;
 }
 
 .linha .grupo {
@@ -73,22 +112,18 @@ main {
   display: flex;
   justify-content: flex-end;
   gap: 12px;
-  margin-top: 24px;
+  margin-top: 26px;
 }
 
 .botoes button {
-  padding: 11px 24px;
+  padding: 11px 26px;
   border: none;
   border-radius: 8px;
   font-family: "Montserrat", sans-serif;
   font-size: 14px;
   cursor: pointer;
   font-weight: 600;
-  transition: opacity 0.2s, transform 0.1s;
-}
-
-.botoes button:hover {
-  opacity: 0.9;
+  transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
 }
 
 .btn-enviar {
@@ -96,14 +131,24 @@ main {
   color: #fff;
 }
 
+.btn-enviar:hover {
+  background-color: #734f2c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(140, 98, 57, 0.28);
+}
+
 .btn-limpar {
-  background-color: #e0e0e0;
-  color: #333;
+  background-color: #e6e1dc;
+  color: #3f3e3d;
+}
+
+.btn-limpar:hover {
+  background-color: #d8d1ca;
 }
 
 @media (max-width: 600px) {
   .box-form {
-    padding: 25px 20px;
+    padding: 26px 20px;
   }
 
   .linha {
