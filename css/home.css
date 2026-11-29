@@ -132,3 +132,10 @@ main {
   box-shadow: 0 12px 28px rgba(63, 62, 61, 0.16); 
   transition: transform 0.35s ease, box-shadow 0.35s ease, outline-color 0.35s ease;
 }
+
+
+#img-modelista:hover {
+  transform: translateY(-4px); 
+  outline-color: #8c6239; 
+  box-shadow: 0 16px 34px rgba(63, 62, 61, 0.22);
+}
