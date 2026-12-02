@@ -139,10 +139,10 @@ footer {
   color: #fff;
 }
 
-.contatos-footer img {
-  width: 20px;
-  height: 20px;
+.contatos-footer i {
+  font-size: 20px;
 }
+
 
 @media (max-width: 768px) {
   header {
