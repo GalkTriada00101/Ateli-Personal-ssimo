@@ -12,7 +12,6 @@ body {
   padding: 40px 5% 25px;
 }
 
-
 #banner img {
   max-width: 360px;
   width: 100%;
@@ -55,7 +54,6 @@ main {
   transform: translateY(-4px);
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.16);
 }
-
 
 .img-categorias {
   width: 100%;
@@ -117,25 +115,70 @@ main {
 }
 
 .imagem-sobre {
- width: 48%;
+  width: 48%;
   display: flex;
   justify-content: center;
 }
 
-
 #img-modelista {
   width: auto;
-  height: 360px; 
+  height: 360px;
   border-radius: 12px;
-  border: 4px solid #fffdfb; 
-  outline: 1px solid #cbb9b1; 
-  box-shadow: 0 12px 28px rgba(63, 62, 61, 0.16); 
+  border: 4px solid #fffdfb;
+  outline: 1px solid #cbb9b1;
+  box-shadow: 0 12px 28px rgba(63, 62, 61, 0.16);
   transition: transform 0.35s ease, box-shadow 0.35s ease, outline-color 0.35s ease;
 }
 
-
 #img-modelista:hover {
-  transform: translateY(-4px); 
-  outline-color: #8c6239; 
+  transform: translateY(-4px);
+  outline-color: #8c6239;
   box-shadow: 0 16px 34px rgba(63, 62, 61, 0.22);
+}
+
+@media (max-width: 768px) {
+  #banner {
+    padding: 25px 5% 15px;
+  }
+
+  #banner img {
+    max-width: 240px;
+  }
+
+  #container {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .img-categorias {
+    height: 240px;
+  }
+
+  #sobre {
+    margin-top: 50px;
+    padding: 40px 5%;
+  }
+
+  #sobre h2 {
+    text-align: center;
+    font-size: 1.75rem;
+  }
+
+  .container-sobre {
+    flex-direction: column-reverse;
+    gap: 24px;
+  }
+
+  .text-sobre,
+  .imagem-sobre {
+    width: 100%;
+  }
+
+  #img-modelista {
+    height: 310px;
+  }
 }
