@@ -132,3 +132,57 @@ footer {
   display: flex;
   align-items: center;
 }
+
+@media (max-width: 768px) {
+  header {
+    padding: 12px 4%;
+    gap: 10px;
+  }
+
+  .nav-esquerda {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .logo-img {
+    width: 42px;
+    height: 42px;
+  }
+
+  nav ul {
+    gap: 14px;
+  }
+
+  nav a,
+  .btn-pedidos {
+    font-size: 12px;
+  }
+
+  .btn-pedidos {
+    width: 100%;
+    padding-top: 8px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .btn-pedidos br {
+    display: none;
+  }
+
+  .redes-footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  nav ul {
+    gap: 10px;
+  }
+
+  nav a,
+  .btn-pedidos {
+    font-size: 11px;
+  }
+}
