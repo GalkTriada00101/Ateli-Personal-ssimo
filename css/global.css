@@ -125,12 +125,23 @@ footer {
 .contatos-footer {
   display: flex;
   align-items: center;
-  gap: 8px;
 }
 
 .contatos-footer a {
   display: flex;
   align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #ccc;
+}
+
+.contatos-footer a:hover {
+  color: #fff;
+}
+
+.contatos-footer img {
+  width: 20px;
+  height: 20px;
 }
 
 @media (max-width: 768px) {
@@ -166,7 +177,12 @@ footer {
   }
 
   .btn-pedidos br {
-    display: none;
+    content: " ";
+    display: inline;
+  }
+
+  .btn-pedidos br::after {
+    content: " ";
   }
 
   .redes-footer {
